@@ -488,3 +488,9 @@
     [aux2] メニューを登録した場合に言語設定のプラグイン名のセクションを優先して参照するようにした
     プラグイン名を表示する場合に言語設定のプラグイン名のセクションを優先して参照するようにした
     ウィンドウクライアントのサンプルプラグインを更新
+
+    [2026/11/21]
+    [auf2] draw_poly(),draw_poly_to_resource()でテクスチャを利用しない場合にresourceにnullptrを指定出来ないのを修正 
+    [auf2] FILTER_ITEM_COLOR_LISTを追加
+    [auf2] ANCHOR_SECTION,ANCHOR_HANDLEを仮追加
+    [auf2] サンプルフィルタプラグインを更新
